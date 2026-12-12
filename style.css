@@ -1,0 +1,553 @@
+
+/* Basic Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #FFFFFF;
+    color: #102A43;
+}
+
+/* Navigation Bar */
+header {
+    background-color: #102A43;
+    padding: 18px 8%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: white;
+    font-size: 26px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.navbar a:hover {
+    color: #20A9A5;
+}
+
+/* Home Section */
+.home {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    background:
+    linear-gradient(rgba(16,42,67,0.55),
+    rgba(16,42,67,0.55)),
+    url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee")
+    center/cover no-repeat;
+}
+
+.home-content {
+    max-width: 600px;
+    color: white;
+}
+
+.home-content h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.home-content p {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.home-btn {
+    display: inline-block;
+    background-color: #20A9A5;
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+/* Booking Section */
+.booking {
+    padding: 60px 8%;
+    text-align: center;
+    background-color: #EAF5F5;
+}
+
+.booking h2,
+.about h2,
+.contact h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.booking p {
+    margin-bottom: 25px;
+}
+
+.transport-options {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.mode-btn {
+    padding: 13px 35px;
+    border: 1px solid #20A9A5;
+    background-color: white;
+    color: #102A43;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.mode-btn:hover,
+.mode-btn.active {
+    background-color: #20A9A5;
+    color: white;
+}
+
+#booking-area {
+    margin: 25px auto 0;
+    max-width: 650px;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+/* About Section */
+.about {
+    padding: 60px 8%;
+    text-align: center;
+    line-height: 1.8;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+}
+
+/* Contact Section */
+.contact {
+    padding: 50px 8%;
+    text-align: center;
+    background-color: #EAF5F5;
+    line-height: 1.8;
+}
+
+/* Footer */
+footer {
+    background-color: #102A43;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    line-height: 1.8;
+}
+
+/* Mobile Layout */
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .navbar ul {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .home {
+        min-height: 420px;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .home-content h1 {
+        font-size: 32px;
+    }
+
+    .booking h2,
+    .about h2,
+    .contact h2 {
+        font-size: 25px;
+    }
+}
+
+/* Booking Form */
+
+#booking-area h3 {
+    margin-bottom: 20px;
+    color: #102A43;
+}
+
+#search-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+}
+
+#search-form label {
+    font-weight: bold;
+}
+
+#search-form select,
+#search-form input {
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    width: 100%;
+    background-color: white;
+    font-size: 15px;
+}
+
+#search-form button {
+    padding: 13px;
+    background-color: #20A9A5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+#search-form button:hover {
+    background-color: #168681;
+}
+
+#result {
+    margin-top: 25px;
+    line-height: 2;
+    text-align: left;
+}
+
+/* Passenger Details Form */
+
+#passenger-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+}
+
+#passenger-form label {
+    font-weight: bold;
+}
+
+#passenger-form input {
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+#passenger-form button,
+#continue-btn {
+    padding: 13px;
+    background-color: #20A9A5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+#passenger-form button:hover,
+#continue-btn:hover {
+    background-color: #168681;
+}
+/* Booking Results and Confirmation */
+
+#result {
+    margin-top: 25px;
+    padding: 20px;
+    background-color: #F8FCFC;
+    border-radius: 8px;
+    line-height: 2;
+    text-align: left;
+}
+
+#result h3 {
+    color: #102A43;
+    margin-bottom: 12px;
+}
+
+#result p {
+    margin-bottom: 5px;
+}
+
+#result button {
+    padding: 13px 22px;
+    background-color: #20A9A5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+#result button:hover {
+    background-color: #168681;
+}
+/* Popular Destinations */
+
+.destinations {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.destinations h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.destinations > p {
+    margin-bottom: 30px;
+}
+
+.destination-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.destination-card {
+    background-color: white;
+    width: 250px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.10);
+    text-align: left;
+}
+
+.destination-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.destination-card h3 {
+    padding: 12px 15px 5px;
+}
+
+.destination-card p {
+    padding: 0 15px 18px;
+    line-height: 1.6;
+}
+/* Why Choose Us */
+
+.why-us {
+    padding: 60px 8%;
+    text-align: center;
+    background-color: #EAF5F5;
+}
+
+.why-us h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.why-us > p {
+    margin-bottom: 30px;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.feature-card {
+    background-color: white;
+    padding: 25px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.feature-card h3 {
+    margin-bottom: 12px;
+    color: #20A9A5;
+}
+
+.feature-card p {
+    line-height: 1.6;
+}
+/* Travel Benefits */
+
+.benefits {
+    padding: 60px 8%;
+    text-align: center;
+    background-color: white;
+}
+
+.benefits h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.benefits > p {
+    margin-bottom: 30px;
+}
+
+.benefit-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.benefit-card {
+    width: 250px;
+    padding: 25px;
+    background-color: #EAF5F5;
+    border-radius: 10px;
+}
+
+.benefit-card h3 {
+    color: #20A9A5;
+    margin-bottom: 12px;
+}
+
+.benefit-card p {
+    line-height: 1.6;
+}
+/* Print Booking */
+
+@media print {
+
+    header,
+    .home,
+    .destinations,
+    .why-us,
+    .benefits,
+    .booking > h2,
+    .booking > p,
+    .transport-options,
+    .about,
+    .contact,
+    footer {
+        display: none;
+    }
+
+    body {
+        background-color: white;
+    }
+
+    #booking-area {
+        box-shadow: none;
+        width: 100%;
+    }
+
+    #result {
+        background-color: white;
+        border: 1px solid #cccccc;
+    }
+
+    #result button {
+        display: none;
+    }
+}
+/* Contact Form */
+
+#contact-form {
+    max-width: 550px;
+    margin: 25px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+}
+
+#contact-form label {
+    font-weight: bold;
+}
+
+#contact-form input,
+#contact-form textarea {
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 15px;
+    width: 100%;
+}
+
+#contact-form button {
+    padding: 13px;
+    background-color: #20A9A5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#contact-form button:hover {
+    background-color: #168681;
+}
+
+#contact-result {
+    margin-top: 15px;
+    font-weight: bold;
+}
+/* FAQ Section */
+
+.faq {
+    padding: 60px 8%;
+    background-color: white;
+}
+
+.faq h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.faq > p {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.faq-item {
+    max-width: 750px;
+    margin: 15px auto;
+    padding: 20px;
+    background-color: #EAF5F5;
+    border-radius: 8px;
+}
+
+.faq-item h3 {
+    color: #102A43;
+    margin-bottom: 10px;
+}
+
+.faq-item p {
+    line-height: 1.6;
+}

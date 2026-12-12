@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AD Transit | Making Every Journey Easier</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">AD Transit</h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#booking">Book Tickets</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h1>Making Every Journey Easier</h1>
+
+            <p>
+                Your journey begins here. Explore convenient
+                travel options by car, bus and train.
+            </p>
+
+            <a href="#booking" class="home-btn">
+                Explore Travel Options
+            </a>
+        </div>
+    </section>
+<!-- Popular Destinations -->
+<section class="destinations">
+
+    <h2>Popular Destinations</h2>
+    <p>Explore some beautiful places for your next journey.</p>
+
+    <div class="destination-container">
+
+        <div class="destination-card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Jagannath%20Temple%2C%20Puri%2C%20Odisha.jpg?width=800" alt="Jagannath Temple, Puri">
+            <h3>Puri</h3>
+            <p>Enjoy the beauty of the seaside and famous temples.</p>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Howrah_Bridge%2C_Kolkota.jpg/1280px-Howrah_Bridge%2C_Kolkota.jpg" alt="Howrah Bridge, Kolkata">
+            <h3>Kolkata</h3>
+            <p>Discover the culture and charm of the City of Joy.</p>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lingaraj%20Temple%2C%20Bhubaneswar.jpg?width=800" alt="Lingaraj Temple, Bhubaneswar">
+            <h3>Bhubaneswar</h3>
+            <p>Explore the historic temples of the Temple City.</p>
+        </div>
+
+    </div>
+
+</section>
+    <!-- Booking Section -->
+    <section class="booking" id="booking">
+        <h2>Plan Your Journey</h2>
+        <p>Choose your preferred mode of transport.</p>
+
+        <div class="transport-options">
+            <button class="mode-btn">Train</button>
+            <button class="mode-btn">Bus</button>
+            <button class="mode-btn">Car</button>
+        </div>
+
+        <div id="booking-area">
+            Select a transport option to get started.
+        </div>
+    </section>
+<!-- Why Choose Us -->
+<section class="why-us">
+
+    <h2>Why Choose AD Transit?</h2>
+    <p>We make planning your journey simple and convenient.</p>
+
+    <div class="features">
+
+        <div class="feature-card">
+            <h3>Easy Booking</h3>
+            <p>Find your travel options in one place.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>Multiple Choices</h3>
+            <p>Explore car, bus and train travel options.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>Simple Planning</h3>
+            <p>Check estimated fares and journey details easily.</p>
+        </div>
+
+    </div>
+
+</section>
+  <!-- Travel Benefits -->
+<section class="benefits">
+
+    <h2>Travel Made Simple</h2>
+    <p>Everything you need to plan a comfortable journey.</p>
+
+    <div class="benefit-container">
+
+        <div class="benefit-card">
+            <h3>Save Time</h3>
+            <p>Compare different travel options in one place.</p>
+        </div>
+
+        <div class="benefit-card">
+            <h3>Plan Better</h3>
+            <p>View estimated fares and travel details before your journey.</p>
+        </div>
+
+        <div class="benefit-card">
+            <h3>Travel Easily</h3>
+            <p>Choose the transport option that suits your plans.</p>
+        </div>
+
+    </div>
+
+</section>
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2>About AD Transit</h2>
+        <p>
+            AD Transit brings different travel options
+            together in one place. Our aim is to make
+            journey planning simple and convenient.
+        </p>
+    </section>
+<!-- Frequently Asked Questions -->
+<section class="faq">
+
+    <h2>Frequently Asked Questions</h2>
+    <p>Here are some common questions about AD Transit.</p>
+
+    <div class="faq-item">
+        <h3>1. What is AD Transit?</h3>
+        <p>AD Transit is a travel portal that brings car, bus and train options together.</p>
+    </div>
+
+    <div class="faq-item">
+        <h3>2. How can I search for a journey?</h3>
+        <p>Select your transport, choose your locations and enter your travel details.</p>
+    </div>
+
+    <div class="faq-item">
+        <h3>3. Can I check the estimated fare?</h3>
+        <p>Yes, the portal displays sample estimated fares for supported routes.</p>
+    </div>
+
+    <div class="faq-item">
+        <h3>4. Can I print my booking details?</h3>
+        <p>Yes, you can use the print option after completing a sample booking.</p>
+    </div>
+
+</section>
+    <!-- Contact Section -->
+<section class="contact" id="contact">
+
+    <h2>Contact Us</h2>
+    <p>Have questions? Send us a message.</p>
+
+    <form id="contact-form">
+
+        <label>Your Name:</label>
+        <input type="text" id="contact-name" required>
+
+        <label>Email Address:</label>
+        <input type="email" id="contact-email" required>
+
+        <label>Your Message:</label>
+        <textarea id="contact-message" rows="5" required></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+    <p id="contact-result"></p>
+
+</section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 AD Transit. All Rights Reserved.</p>
+        <p>Making Every Journey Easier</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
